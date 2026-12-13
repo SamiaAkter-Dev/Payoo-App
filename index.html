@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payoo App</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="src/all.min.css">
+    <link rel="stylesheet" href="src/output.css">
+
+</head>
+<body class="bg-[#F4F5F7] min-h-scree">
+      <section>
+        <div class="bg-[#ffffff] py-7.5 px-[24px] mx-auto mt-[15%] w-100.5 rounded-[20px]" id="logInPage">
+          
+            <h3 class="text-[16px] text-[#080808] font-medium font-outfit pb-2.5">Mobile Number</h3>
+               <input class="text-[16px] font-medium font-outfit py-3.75 pl-5 pr-25 bg-[#F4F5F7] rounded-[30px] outline-0" type="text" placeholder="Enter Your Number" id="mobileNumber">
+               <h3 class="text-[16px] text-[#080808] font-medium font-outfit pt-2.5">4 Digit Pin</h3>
+               <input class="text-[16px] font-medium font-outfit py-3.75 pl-5 pr-25  bg-[#F4F5F7] rounded-[30px] outline-0 mt-2.5" type="text" placeholder="Enter 4 Digit Pin" id="pinNumber">
+
+               <a class="bg-[#0874F2] py-3.75 px-35.75 inline-block mt-5 text-[20px] text-[#ffffff] font-semibold font-outfit rounded-[30px]" href="#" id="logInBtn">Login</a>
+                 <h3 id="errorMsg" class="text-[16px] font-medium font-outfit mt-[20px]"></h3> 
+             <div id="Page-two">
+    
+      
+   </div>  
+ </div>
+</section>
+         <!-- Page Two Part Start  -->
+    <section>
+      <div class="bg-[#ffffff] py-7.5 px-[30px] max-w-100.5 mx-auto mt-[10%] rounded-[20px]" id="pageTwo" hidden>
+      <div class="flex gap-7.5 items-center">
+        <div class="">
+          <img src="images/Group.png" alt="Group.png">
+        </div>
+        <div class="">
+          <h3 class="text-[18px] text-[#080808] font-extrabold font-outfit">$ <span id="availableBalance"> 500</span></h3>
+          <p class="text-[14px] text-[#080808]/60 font-normal font-outfit">Available Balance</p>
+        </div>
+          <div class="">
+           <a class="text-[#080808]/50 text-[14px] font-normal font-outfit border border-[#080808]/50 py-[10px] px-3.75 rounded-[10px]" href="#"><i class="fa-solid fa-right-to-bracket"></i>Log Out</a>
+          </div>
+        </div>
+        <div class="bg-[#080808]/40 w-full h-[1px] mt-[20px]"></div>
+        <h1 class="text-[24px] text-[#080808] font-bold font-outfit mt-[20px]">🔥 Welcome to Payooo!</h1>
+
+        <p class="whitespace-nowrap text-[16px] text-[#080808]/60 font-outfit font-normal">Enjoy easy and convenient financial services with us. <br> Cashout charge is low and </p>
+
+        <div class="flex justify-between gap-[10px] items-center mt-5">
+        <div id="addMoney" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/wallet 1.png" alt="images/wallet 1.png">
+          <p class="whitespace-nowrap text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300">Add Money</p>
+        </div>
+         <div id="cashOut" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/cashout.png" alt="cashout.png">
+          <p class="whitespace-nowrap text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300">Cashout</p>
+        </div>
+         <div id="transferMoney" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/transferMoney.png" alt="transferMoney.png">
+          <p class="whitespace-nowrap text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300">Transfer Money</p>
+        </div>  
+      </div>
+  <!-- bottom part  -->
+  <div class="flex justify-between items-center mt-[10px] gap-[10px]">
+          <div id="getBonous" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/getBonous.png" alt="images/wallet 1.png">
+          <p class="whitespace-nowrap text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300">Get Bonus</p>
+        </div>
+
+          <div id="payBill" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/payBill.png" alt="images/wallet 1.png">
+          <p class="whitespace-nowrap text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300">Pay Bill</p>
+        </div>
+
+
+          <div id="transection" class="bg-[#ffffff] border border-[#080808]/60 rounded-2xl py-5 px-5 group hover:bg-[#0874F2]/50 hover:border-[#0874F2]">
+
+          <img class="mx-auto" src="images/transition.png" alt="images/wallet 1.png">
+          <p class="text-[14px] text-[#080808]/70 font-medium font-outfit group-hover:text-[#0874F2] transition-all duration-300 whitespace-nowrap">Transactions</p>
+        </div>
+
+        </div>
+         <!-- Latest Payment Part Start  -->
+<div id="latestPayment">
+  <div class="flex justify-between items-center">
+    <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mt-[50px]">Latest Payment</h3>
+    <a class="text-[14px] text-[#080808]/60 font-outfit font-normal mt-12.5" href="#">View All</a>
+  </div>
+
+  <!-- Card 1 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Electricity Bill</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Bank Deposit</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="whitespace-nowrap text-[16px] text-[#080808]/70 font-semibold font-outfit">Mobile Recharge</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Electricity Bill</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+</div>
+<!-- Latest Payment Part End  -->
+   
+     <!-- Add Money Part Start -->
+<div class="bg-[#F4F5F7] p-[24px] mt-[30px] w-full rounded-[20px]" id="addMoneyPart" hidden>
+  <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mb-[16px]">Add Money</h3>
+  
+  <div class="bg-[#ffffff] p-[24px]  rounded-[20px] w-full">
+   <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mb-[8px]">Select A Bank</h4>
+<select id="addMoneyBank" class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]">
+  <option value="" disabled selected>Select bank</option>
+  <option value="BRAC Bank">BRAC Bank</option>
+  <option value="Dutch-Bangla Bank">Dutch-Bangla Bank</option>
+  <option value="City Bank">City Bank</option>
+  <option value="Islami Bank">Islami Bank</option>
+  <option value="Sonali Bank">Sonali Bank</option>
+</select>
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Bank Account Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 11 digit account number" id="accountNumber">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Amount to Add</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Add Amount to withdraw" id="addAmount">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Pin Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 4 digit pin number" id="accountPinNumber">
+
+     <a class="text-[20px] text-[#ffffff] font-semibold font-outfit bg-[#0874F2] py-[14px] px-[80px] whitespace-nowrap inline-block mt-[20px] rounded-[30px]" id="addMoneyBtn" href="#">Add Money</a>
+  </div>
+</div>
+      <!-- Add Money Part End  -->
+    
+      <!-- Cash Out Part Start  -->
+  <div class="bg-[#F4F5F7] p-[24px] mt-[30px] w-full rounded-[20px]" id="cashOutPart" hidden>
+  <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mb-[16px]">Cash Out</h3>
+  
+  <div class="bg-[#ffffff] p-[24px]  rounded-[20px] w-full">  
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Agent Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 11 digit account number" id="agentNumber">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Amount</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Add Amount to withdraw" id="cashOutAmount">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Pin Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 4 digit pin number" id="cashOutPinNumber">
+
+     <a class="text-[20px] text-[#ffffff] font-semibold font-outfit bg-[#0874F2] py-[14px] px-[50px] whitespace-nowrap inline-block mt-[20px] rounded-[30px]" id="withdrawMoneyBtn" href="#">Withdraw Money</a>
+  </div>
+</div>
+     <!-- Cash Out Part End  -->
+   <!-- Transfer Money Part Start  -->
+<div class="bg-[#F4F5F7] p-[24px] mt-[30px] w-full rounded-[20px]" id="transferPart" hidden>
+  <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mb-[16px]">Transfer Money</h3>
+  
+  <div class="bg-[#ffffff] p-[24px]  rounded-[20px] w-full">  
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">User Account Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 11 digit number" id="transferNumber">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Amount</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter Amount to Transfer" id="transferAmount">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Pin Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 4 digit pin number" id="transferPin">
+
+     <a class="text-[20px] text-[#ffffff] font-semibold font-outfit bg-[#0874F2] py-[14px] px-[80px] whitespace-nowrap inline-block mt-[20px] rounded-[30px]" id="sendNowBtn" href="#">Send Now</a>
+  </div>
+</div>
+    <!-- Transfer Money Part End  -->
+
+
+
+          
+      </div>      
+   </div>     
+   </div>
+  </div>
+</section>
+  <!-- Page Two Part End -->
+  <script src="js/all.min.js"></script>
+  <script src="js/script.js"></script>
+
+</body>
+</html>

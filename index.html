@@ -13,7 +13,7 @@
 </head>
 <body class="bg-[#F4F5F7] min-h-scree">
       <section>
-        <div class="bg-[#ffffff] py-7.5 px-[24px] mx-auto mt-[15%] w-100.5 rounded-[20px]" id="logInPage">
+        <div class="bg-[#ffffff] py-7.5 px-[24px] mx-auto mt-[10%] w-100.5 rounded-[20px]" id="logInPage">
           
             <h3 class="text-[16px] text-[#080808] font-medium font-outfit pb-2.5">Mobile Number</h3>
                <input class="text-[16px] font-medium font-outfit py-3.75 pl-5 pr-25 bg-[#F4F5F7] rounded-[30px] outline-0" type="text" placeholder="Enter Your Number" id="mobileNumber">
@@ -22,9 +22,7 @@
 
                <a class="bg-[#0874F2] py-3.75 px-35.75 inline-block mt-5 text-[20px] text-[#ffffff] font-semibold font-outfit rounded-[30px]" href="#" id="logInBtn">Login</a>
                  <h3 id="errorMsg" class="text-[16px] font-medium font-outfit mt-[20px]"></h3> 
-             <div id="Page-two">
-    
-      
+             <div id="Page-two">  
    </div>  
  </div>
 </section>
@@ -220,7 +218,138 @@
 
 
 
-          
+ <!-- Get Bonus Part Start -->
+    <div class="bg-[#F4F5F7] p-[24px] mt-[30px] w-full rounded-[20px]" id="bonusPart" hidden>
+       <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mb-[16px]">Get Bonus</h3>
+  
+       <div class="bg-[#ffffff] p-[24px]  rounded-[20px] w-full">  
+      <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Enter Bonus Coupon</h4>
+      <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter your coupon" id="couponNumber">
+
+     <a class="text-[20px] text-[#ffffff] font-semibold font-outfit bg-[#0874F2] py-[14px] px-[80px] whitespace-nowrap inline-block mt-[20px] rounded-[30px]" id="getBonusBtn" href="#">Get Bonus</a>
+  </div>
+</div>
+   <!-- Get Bonus Part End -->
+
+    
+
+   <!-- Pay Bill Part Start  -->
+  <div class="bg-[#F4F5F7] p-[24px] mt-[30px] w-full rounded-[20px]" id="payBillPart" hidden>
+  <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mb-[16px]">Pay Bill</h3>
+  
+  <div class="bg-[#ffffff] p-[24px]  rounded-[20px] w-full">
+   <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mb-[8px]">Select To Pay</h4>
+<select id="payBillBank" class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]">
+  <option value="" disabled selected>Select bank</option>
+  <option value="BRAC Bank">BRAC Bank</option>
+  <option value="Dutch-Bangla Bank">Dutch-Bangla Bank</option>
+  <option value="City Bank">City Bank</option>
+  <option value="Islami Bank">Islami Bank</option>
+  <option value="Sonali Bank">Sonali Bank</option>
+</select>
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Biller Account Number </h4>
+    <input class="w-full text-[#080808]/70 py-[14px]   x px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 11 digit account number" id="billerAccountNumber">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Amount to Pay</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Add Amount to pay" id="billAmount">
+
+    <h4 class="text-[16px] text-[#080808]/60 font-medium font-outfit mt-[16px] mb-[8px]">Pin Number</h4>
+    <input class="w-full text-[#080808]/70 py-[14px] px-[20px] bg-[#F4F5F7] outline-0 rounded-[30px]" type="text" placeholder="Enter 4 digit pin number" id="payAccountPinNumber">
+
+     <a class="text-[20px] text-[#ffffff] font-semibold font-outfit bg-[#0874F2] py-[14px] px-[80px] whitespace-nowrap inline-block mt-[20px] rounded-[30px]" id="payNowBtn" href="#">Pay Now</a>
+  </div>
+</div>
+    
+   
+     <!-- Pay Bill Part End  -->
+
+   <!-- Transaction Part Start  -->
+
+<div id="transactionPart" hidden>
+  <div class="flex justify-between items-center">
+    <h3 class="text-[18px] text-[#080808] font-outfit font-semibold mt-[50px]">Transaction History</h3>
+    <a class="text-[14px] text-[#080808]/60 font-outfit font-normal mt-12.5" href="#">View All</a>
+  </div>
+
+  <!-- Card 1 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Electricity Bill</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 2 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Bank Deposit</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 3 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="whitespace-nowrap text-[16px] text-[#080808]/70 font-semibold font-outfit">Mobile Recharge</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+
+  <!-- Card 4 -->
+  <div class="bg-[#ffffff] py-[15px] px-[30px] border border-[#080808]/60 mt-[20px] rounded-[15px]">
+    <div class="flex gap-[20px]">
+      <div>
+        <img src="images/latest-payment.png" alt="latest-payment.png">
+      </div>
+      <div>
+        <h3 class="text-[16px] text-[#080808]/70 font-semibold font-outfit">Electricity Bill</h3>
+        <p class="text-[12px] text-[#080808]/60 font-normal font-outfit">Today 01:44 AM</p>
+      </div>
+      <i class="fa-solid fa-ellipsis-vertical ml-[50px] mt-[10px]"></i>
+    </div>
+  </div>
+</div>
+
+
+<!-- Transaction Part End  -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
       </div>      
    </div>     
    </div>

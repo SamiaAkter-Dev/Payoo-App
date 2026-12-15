@@ -131,7 +131,7 @@ addMoneyBtn.addEventListener("click", () => {
  })
 
 withdrawMoneyBtn.addEventListener("click", () => {
-  if(agentNumber.value ==="" || cashOutAmount.value === "" ||  accountPinNumber.value ===""){
+  if(agentNumber.value ==="" || cashOutAmount.value === "" ||  cashOutPinNumber.value ===""){
       alert("Please enter your all details"); return;
   } 
   else if(agentNumber.value.length !== 11 ){
@@ -150,9 +150,9 @@ withdrawMoneyBtn.addEventListener("click", () => {
 
   let newBalance = currentBalance - amountToWithdraw
   availableBalance.innerText = newBalance;
-  alert("Cash Out successful!");
+    alert("Cash Out successful!");
 
-  agentNumber.value = "";
+   agentNumber.value = "";
   cashOutAmount.value = "";
   accountPinNumber.value = "";
 })
